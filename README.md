@@ -8,6 +8,24 @@
 
 ### 一、确定需求
 
+定义，我们把旧系统Deepin V23定义为：源系统
+
+我们把新系统Deepin V25定义为：目标系统
+
+类似的：
+
+- 源路径、目标路径
+
+- 源家目录、目标家目录
+
+- 源用户名、目标用户名
+
+规范的描述有助于防止混淆。
+
+---
+
+它需要在目标系统中运行，也就是新系统，而不是旧系统，也不是其他的Ubuntu或者live。
+
 它可以，扫描到你，旧系统中，安装的以下软件：
 
 - 通过应用商店、星火应用商店、apt命令、ll-cli命令，安装的**deb软件包**和**玲珑应用**
@@ -19,5 +37,31 @@
 
 而其他的，例如`/opt`下的文件，你自行编译安装到其他位置的软件，它做不到。
 
+### 切换到root用户并进入工作目录
+
+```bash
+sudo su -
+git clone https://gitee.com/deng_wenyi/deepin-v23-to-v25-python-script
+mv deepin-v23-to-v25-python-script/migrate_workdir /root/
+cd migrate_workdir
+```
+
 ### 扫描软件包
 
+```bash
+python3 scan_soft.py <源系统的根目录，可能是/media/likewendy/c5b68963-7f31-453f-8a33-11d45badf8cc/home/likewendy这样的>
+```
+
+它会创建两个文本文件，里面记载了软件包名
+
+>apt_installed.txt 对应：通过应用商店、星火应用商店、apt命令、ll-cli命令，安装的**deb软件包**和**玲珑应用**
+
+>deb_installed.txt 对应：通过`.deb`文件安装的deb软件包
+
+![输入图片说明](%E6%88%AA%E5%9B%BE_deepin-terminal_20250806222618.png)
+
+文件里面的内容是这样的：
+
+![输入图片说明](%E6%88%AA%E5%9B%BE_deepin-terminal_20250806222655.png)
+
+![输入图片说明](%E6%88%AA%E5%9B%BE_deepin-terminal_20250806222703.png)
