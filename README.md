@@ -37,7 +37,7 @@
 
 而其他的，例如`/opt`下的文件，你自行编译安装到其他位置的软件，它做不到。
 
-### 切换到root用户并进入工作目录
+### 二、切换到root用户并进入工作目录
 
 ```bash
 sudo su -
@@ -46,7 +46,7 @@ mv deepin-v23-to-v25-python-script/migrate_workdir /root/
 cd migrate_workdir
 ```
 
-### 扫描软件包
+### 三、扫描软件包
 
 ```bash
 python3 scan_soft.py <源系统的根目录，可能是/media/likewendy/c5b68963-7f31-453f-8a33-11d45badf8cc/home/likewendy这样的>
@@ -65,3 +65,13 @@ python3 scan_soft.py <源系统的根目录，可能是/media/likewendy/c5b68963
 ![输入图片说明](%E6%88%AA%E5%9B%BE_deepin-terminal_20250806222655.png)
 
 ![输入图片说明](%E6%88%AA%E5%9B%BE_deepin-terminal_20250806222703.png)
+
+下一步你需要根据软件包名，手动安装它们。
+
+一些指引：
+
+- 对于通过`.deb`文件安装的软件包，你需要去那个软件发布的地方，例如github、官网，去下载新的`.deb`并安装。
+
+- 对于（通过应用商店、星火应用商店、apt命令、ll-cli命令，安装的**deb软件包**和**玲珑应用**），命令行软件优先通过apt命令安装，玲珑应用和常见的deb软件包优先通过应用商店安装，其次考虑星火应用商店，遇到玲珑应用安装错误再使用ll-cli。
+
+……未完待续
