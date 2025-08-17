@@ -105,10 +105,10 @@ python3 scan_soft.py <源系统的根目录，可能是/media/likewendy/c5b68963
 7. 获取目标用户家目录
 8. 创建备份
 9. 准备排除列表（添加额外排除项）
-
+```
 /.config/deepin 存储了 deepin 自带的应用程序的设置
 /.config/systemd/user 含有一些会导致音频服务挂掉的软链接
-
+```
 10. 检查存储空间
 11. 用户确认
 12. 执行迁移
