@@ -143,7 +143,7 @@ python3 scan_soft.py <源系统的根目录，可能是/media/likewendy/c5b68963
 
 命令行参数：
 
-
+![输入图片说明](1755456218783.png)
 
 例子：
 
