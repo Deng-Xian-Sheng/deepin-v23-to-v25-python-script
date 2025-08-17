@@ -131,6 +131,6 @@ python3 scan_soft.py <源系统的根目录，可能是/media/likewendy/c5b68963
 
 ![输入图片说明](%E6%88%AA%E5%9B%BE_deepin-terminal_20250807181251.png)
 
-默认会备份目标家目录，输出是这样的：
+默认会备份目标用户家目录，输出是这样的：
 
 ![输入图片说明](%E6%88%AA%E5%9B%BE_deepin-terminal_20250811212657.png)
